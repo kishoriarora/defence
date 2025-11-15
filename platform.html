@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funding & Alliances | Kshitej Defence Systems</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/platform.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Kshitej Defence Logo" />
+       <h1>Ｋｓｈｉｔｅ 𝒋</h1>
+    </div>
+    <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <!-- <li><a href="team.html">Team</a></li> -->
+                <li><a href="reserch and innovation.html">Research & innovatio</a></li> 
+                <li><a href="projects.html">Projects</a></li>               
+                <li><a href="platform.html">Platform</a></li>              
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+
+  <section class="funding-hero">
+    <img src="images/platform3.jpg" alt="Funding Hero" class="funding-bg" />
+    <div class="funding-overlay"></div>
+    <div class="funding-text">
+        <h2>Investment & Strategic Alliances</h2>
+        <p>Empowering innovation through visionary investors and defence collaborations.</p>
+    </div>
+</section>
+
+<section class="funding-content">
+    <div class="content-container">
+        <div class="funding-intro">
+            <h3>Securing the Future of Autonomous Defence</h3>
+            <p>
+                Kshitej Defence Systems has raised <strong>$5 Million</strong> in a seed round from leading defence investors, 
+                enabling us to accelerate our R&D in autonomous aerial technologies and scale production of the 
+                <strong>NabhAstra Parachute System</strong>. 
+                This strategic investment strengthens our commitment to national security innovation.
+            </p>
+        </div>
+
+        <div class="funding-image">
+            <img src="images/funding_win.jpg" alt="Funding Event" />
+        </div>
+    </div>
+
+    <div class="press-link">
+        <a href="#" class="btn-white">View Official Press Release</a>
+    </div>
+</section>
+
+<section class="funding-stats">
+    <div class="stats-container">
+        <div class="stat">
+            <h3 data-target="5" data-prefix="$" data-suffix="M+">$0M+</h3>
+            <p>Funding Raised</p>
+        </div>
+        <div class="stat">
+            <h3 data-target="7">0</h3>
+            <p>Strategic Investors</p>
+        </div>
+        <div class="stat">
+            <h3 data-target="4">0</h3>
+            <p>Technology Awards</p>
+        </div>
+        <div class="stat">
+            <h3 data-target="10" data-suffix="+">0+</h3>
+            <p>Academic Partnerships</p>
+        </div>
+    </div>
+</section>
+
+<section class="timeline-section">
+    <h3>Funding & Growth Timeline</h3>
+    <div class="timeline-container">
+        <div class="timeline-item">
+            <div class="timeline-date">2023 Q1</div>
+            <div class="timeline-content">
+                <h4>Company Founded</h4>
+                <p>Kshitej Defence Systems established with a vision to revolutionize autonomous defense technologies in India.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">2023 Q4</div>
+            <div class="timeline-content">
+                <h4>First Prototype Launch</h4>
+                <p>Successfully deployed NabhAstra prototype with 98% recovery rate in initial trials.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">2024 Q2</div>
+            <div class="timeline-content">
+                <h4>Seed Funding Round</h4>
+                <p>Secured $5 Million from leading defense-focused venture capital firms and strategic investors.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">2024 Q4</div>
+            <div class="timeline-content">
+                <h4>Government Partnership</h4>
+                <p>Awarded contracts for collaborative R&D with Indian defense research organizations.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-date">2025 Q1</div>
+            <div class="timeline-content">
+                <h4>Production Scale-Up</h4>
+                <p>Expanded manufacturing capabilities to meet growing demand from defense and aerospace sectors.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Kshitej Defence Systems | Innovating Indian Aerospace</p>
+</footer>
+
+<script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // Scroll reveal
+    function scrollReveal() {
+        const elements = document.querySelectorAll('.content-container, .press-link, .stat, .timeline-item');
+        
+        elements.forEach(element => {
+            const elementTop = element.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (elementTop < windowHeight - 100) {
+                element.classList.add('visible');
+            }
+        });
+    }
+
+    // Counter animation
+    function animateCounter(element) {
+        const target = parseFloat(element.getAttribute('data-target'));
+        const prefix = element.getAttribute('data-prefix') || '';
+        const suffix = element.getAttribute('data-suffix') || '';
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+
+        const counter = setInterval(() => {
+            current += step;
+            if (current >= target) {
+                current = target;
+                clearInterval(counter);
+            }
+            
+            element.textContent = prefix + Math.floor(current) + suffix;
+        }, 16);
+    }
+
+    // Initialize counters on scroll
+    let countersAnimated = false;
+    function checkCounters() {
+        const statsSection = document.querySelector('.funding-stats');
+        if (!statsSection) return;
+        
+        const statsSectionTop = statsSection.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+
+        if (statsSectionTop < windowHeight - 100 && !countersAnimated) {
+            countersAnimated = true;
+            const counters = document.querySelectorAll('.stat h3');
+            counters.forEach(counter => animateCounter(counter));
+        }
+    }
+
+    // Event listeners
+    window.addEventListener('scroll', () => {
+        scrollReveal();
+        checkCounters();
+    });
+
+    window.addEventListener('load', () => {
+        scrollReveal();
+        checkCounters();
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav ul');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            if (nav.style.display === 'flex') {
+                nav.style.display = 'none';
+            } else {
+                nav.style.display = 'flex';
+                nav.style.flexDirection = 'column';
+                nav.style.position = 'absolute';
+                nav.style.top = '70px';
+                nav.style.right = '25px';
+                nav.style.background = 'rgba(0, 0, 0, 0.98)';
+                nav.style.padding = '20px';
+                nav.style.borderRadius = '4px';
+                nav.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+            }
+        });
+    }
+</script>

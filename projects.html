@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects & Technology | Kshitej Defence Systems</title> 
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="icon" type="image/png" href="images/logo.png" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Kshitej Defence Logo">
+             <h1>Ｋｓｈｉｔｅ 𝒋</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <!-- <li><a href="team.html">Team</a></li> -->
+                <li><a href="reserch and innovation.html">Research & innovatio</a></li> 
+                <li><a href="projects.html">Projects</a></li>               
+                <li><a href="platform.html">Platform</a></li>              
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </header>
+
+   <section class="project-hero">
+    <img src="images/project.webp" alt="Technology Background" class="project-bg-image">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h2>Core Technology Platforms</h2>
+        <p>Our autonomous systems deliver next-generation precision, reliability, and security in contested airspace.</p>
+    </div>
+</section>
+
+<main id="project-features">
+    <section class="tech-feature">
+        <div class="feature-media">
+            <video autoplay muted loop playsinline class="feature-video">
+                <source src="videos/NabhAstra.mp4" type="video/mp4">
+            </video>
+            <div class="feature-overlay"></div>
+        </div>
+        <div class="feature-content">
+            <span class="tech-tag">Protection System</span>
+            <h3>NabhAstra - Adaptive Payload Recovery</h3>
+            <p>NabhAstra is a mission-critical payload recovery solution featuring an <strong>AI-driven deployment system</strong> that analyzes altitude, velocity, and weather in real-time. It guarantees dual-redundancy activation, ensuring the maximum possible recovery rate for sensitive defense assets even under high-G or extreme weather conditions.</p>
+            <ul>
+                <li>Dual-Redundancy Automatic Activation</li>
+                <li>GPS-Guided Trajectory Correction</li>
+            </ul>
+            <a href="#" class="detail-link">View Full Technical Brief</a>
+        </div>
+    </section>
+
+    <section class="tech-feature reverse">
+        <div class="feature-media">
+            <video autoplay muted loop playsinline class="feature-video">
+                <source src="videos/Drishti.mp4" type="video/mp4">
+            </video>
+            <div class="feature-overlay"></div>
+        </div>
+        <div class="feature-content">
+            <span class="tech-tag">Surveillance Platform</span>
+            <h3>Drishti - Autonomous AI Reconnaissance</h3>
+            <p>The Drishti platform provides <strong>zero-latency aerial surveillance</strong>. It leverages proprietary neural networks for real-time object recognition and threat classification, transmitting data over military-grade, encrypted quantum key distribution protocols. Designed for silent, extended endurance missions.</p>
+            <ul>
+                <li>Proprietary Deep-Learning Algorithms</li>
+                <li>Encrypted Quantum Key Communication</li>
+            </ul>
+            <a href="#" class="detail-link">Explore Sensor Specifications</a>
+        </div>
+    </section>
+
+    <section class="tech-feature">
+        <div class="feature-media">
+            <video autoplay muted loop playsinline class="feature-video">
+                <source src="videos/background.mp4" type="video/mp4">
+            </video>
+            <div class="feature-overlay"></div>
+        </div>
+        <div class="feature-content">
+            <span class="tech-tag">Communication & Data</span>
+            <h3>VayuNet - Real-Time Telemetry</h3>
+            <p>VayuNet is our secure, wireless telemetry system designed for live tracking of critical mission data. It monitors altitude, velocity, environmental data, and system diagnostics with <strong>zero risk of signal interception</strong>.</p>
+            <ul>
+                <li>Military-Grade, Secure RF Transmission</li>
+                <li>Altitude & Environmental Data Logging</li>
+            </ul>
+            <a href="#" class="detail-link">View Telemetry Architecture</a>
+        </div>
+    </section>
+</main>
+
+<!-- STATS SECTION -->
+<section class="stats-section">
+    <h3>Platform Performance Metrics</h3>
+    <div class="stats-container">
+        <div class="stat-box">
+            <span class="stat-number" data-target="3">0</span>
+            <p class="stat-label">Active Defense Platforms</p>
+        </div>
+        <div class="stat-box">
+            <span class="stat-number" data-target="99.8">0</span>
+            <p class="stat-label">System Reliability %</p>
+        </div>
+        <div class="stat-box">
+            <span class="stat-number" data-target="500" data-suffix="+">0</span>
+            <p class="stat-label">Successful Deployments</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Kshitej Defence Systems | Innovating Indian Aerospace</p>
+</footer>
+
+<script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    // Scroll reveal for tech features
+    function scrollReveal() {
+        const features = document.querySelectorAll('.tech-feature');
+        const statBoxes = document.querySelectorAll('.stat-box');
+        
+        features.forEach(feature => {
+            const featureTop = feature.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (featureTop < windowHeight - 100) {
+                feature.classList.add('visible');
+            }
+        });
+
+        statBoxes.forEach(box => {
+            const boxTop = box.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            
+            if (boxTop < windowHeight - 100) {
+                box.classList.add('visible');
+            }
+        });
+    }
+
+    // Counter animation
+    function animateCounter(element) {
+        const target = parseFloat(element.getAttribute('data-target'));
+        const suffix = element.getAttribute('data-suffix') || '';
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+
+        const counter = setInterval(() => {
+            current += step;
+            if (current >= target) {
+                current = target;
+                clearInterval(counter);
+            }
+            
+            if (target < 10) {
+                element.textContent = current.toFixed(1) + suffix;
+            } else {
+                element.textContent = Math.floor(current) + suffix;
+            }
+        }, 16);
+    }
+
+    // Initialize counters on scroll
+    let countersAnimated = false;
+    function checkCounters() {
+        const statsSection = document.querySelector('.stats-section');
+        if (!statsSection) return;
+        
+        const statsSectionTop = statsSection.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+
+        if (statsSectionTop < windowHeight - 100 && !countersAnimated) {
+            countersAnimated = true;
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => animateCounter(counter));
+        }
+    }
+
+    // Event listeners
+    window.addEventListener('scroll', () => {
+        scrollReveal();
+        checkCounters();
+    });
+
+    window.addEventListener('load', () => {
+        scrollReveal();
+        checkCounters();
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav ul');
+    
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            if (nav.style.display === 'flex') {
+                nav.style.display = 'none';
+            } else {
+                nav.style.display = 'flex';
+                nav.style.flexDirection = 'column';
+                nav.style.position = 'absolute';
+                nav.style.top = '70px';
+                nav.style.right = '25px';
+                nav.style.background = 'rgba(0, 0, 0, 0.98)';
+                nav.style.padding = '20px';
+                nav.style.borderRadius = '4px';
+                nav.style.border = '1px solid rgba(192, 192, 192, 0.3)';
+            }
+        });
+    }
+</script>
